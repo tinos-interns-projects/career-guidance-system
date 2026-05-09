@@ -114,8 +114,8 @@ career_guidance/
 
 | Role | Name |
 |------|------|
-| Backend, ML & AI Integration | Fathima Swabri E |
-| Frontend & UI | Sobin Sunny |
+| Backend, ML & AI Integration | Fathima Swabri  |
+| Frontend & UI | Sobin Sunny  |
 
 ---
 
